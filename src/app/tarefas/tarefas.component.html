@@ -1,0 +1,26 @@
+<div style="padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+  <!-- Interpolação -->
+  <h2>{{ titulo }}</h2>
+
+  <!-- Two-Way Data Binding [(ngModel)] -->
+  <input 
+    type="text" 
+    [(ngModel)]="novaTarefa" 
+    placeholder="Digite uma tarefa..."
+  >
+
+  <!-- Event Binding (click) -->
+  <button (click)="adicionarTarefa()">Adicionar</button>
+
+  <hr>
+
+  <!-- Diretiva Estrutural *ngFor -->
+  <ul>
+    <li *ngFor="let item of tarefas">
+      {{ item }}
+    </li>
+  </ul>
+
+  <!-- Property Binding [hidden] (Conceito extra) -->
+  <p [hidden]="tarefas.length > 0">A lista está vazia!</p>
+</div>

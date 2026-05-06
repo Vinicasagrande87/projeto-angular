@@ -1,59 +1,33 @@
-# MeuProjetoAngular
+# 📝 Projeto Angular: Conceitos Fundamentais
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.9.
+Este projeto foi desenvolvido como uma atividade prática para consolidar o conhecimento nos pilares fundamentais do framework **Angular**. O objetivo principal foi criar uma aplicação funcional de "Lista de Estudos" aplicando técnicas de comunicação entre template e lógica.
 
-## Development server
+## 🚀 Tecnologias e Versões
+*   **Angular 17+** (Utilizando Standalone Components)
+*   **TypeScript**
+*   **Node.js** (Ambiente de execução)
 
-To start a local development server, run:
+## 💡 Conceitos Aplicados no Código
 
-```bash
-ng serve
-```
+Para cumprir os requisitos da aula, implementei os seguintes conceitos:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 1. Interpolação `{{ }}`
+Utilizada para renderizar dados do componente TypeScript de forma dinâmica no HTML.
+*   **Aplicação:** Exibição do título "Minha Lista de Estudos - ADS".
 
-## Code scaffolding
+### 2. Two-Way Data Binding `[(ngModel)]`
+Implementado para criar uma via de mão dupla entre o campo de input e a variável de lógica.
+*   **Aplicação:** Captura do texto digitado pelo usuário para a criação de novas tarefas em tempo real.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 3. Event Binding `( )`
+Utilizado para capturar interações do usuário (eventos do DOM) e disparar funções.
+*   **Aplicação:** O evento `(click)` no botão "Adicionar" executa a lógica de inserção no array de tarefas.
 
-```bash
-ng generate component component-name
-```
+### 4. Diretiva Estrutural `*ngFor`
+Utilizada para iterar sobre uma lista de dados e gerar elementos HTML repetitivos.
+*   **Aplicação:** Renderização dinâmica de cada item presente no array de tarefas.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 5. Property Binding `[ ]`
+Utilizado para controlar propriedades de elementos HTML baseando-se no estado da aplicação.
+*   **Aplicação:** Controle de visibilidade de mensagens informativas quando a lista está vazia.
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
